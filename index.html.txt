@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sons of Freedom | Mindset and Lifestyle Program</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-black text-white">
+
+  <!-- HERO -->
+  <section class="min-h-screen flex items-center justify-center px-6 text-center">
+    <div class="max-w-3xl">
+      <p class="uppercase tracking-widest text-sm text-gray-400 mb-4">A Mindset and Lifestyle Program for men</p>
+      <h1 class="text-5xl md:text-6xl font-extrabold mb-6">RAISE YOUR STANDARD.</h1>
+      <p class="text-lg md:text-xl text-gray-300 mb-8">
+        A structured, multi-week program designed to help men build discipline, define their values, and become more reliable — physically, mentally, and emotionally.
+      </p>
+      <a href="#apply" class="bg-white text-black font-semibold px-8 py-4 rounded-2xl text-lg hover:scale-105 transition">Apply</a>
+      <p class="text-sm text-gray-500 mt-3">Limited to a select number of participants</p>
+    </div>
+  </section>
+
+  <!-- WHAT THIS IS -->
+  <section class="py-20 px-6 bg-zinc-900 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold mb-6">This Is Not A Fitness Program.</h2>
+      <p class="text-gray-300 text-lg">
+        This is a commitment to raising the way you show up in your life — in your home, your work, your health, and your relationships.
+      </p>
+    </div>
+  </section>
+
+  <!-- EXPECTATIONS -->
+  <section class="py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-10">Participation Requires Commitment To:</h2>
+      <div class="grid md:grid-cols-2 gap-6 text-gray-300 text-lg">
+        <p>Wake up on time daily (no snooze)</p>
+        <p>Follow a structured diet</p>
+        <p>Drink 1 gallon of water per day</p>
+        <p>Abstain from alcohol</p>
+        <p>Read 10 pages per day</p>
+        <p>Train regularly</p>
+        <p>Complete 2 hard physical program sessions weekly</p>
+        <p>Attend weekly brotherhood meetings</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEEKLY STRUCTURE -->
+  <section class="py-20 px-6 bg-zinc-900">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10">Each Week Includes:</h2>
+      <div class="grid md:grid-cols-2 gap-6 text-gray-300 text-lg">
+        <p>Required Reading</p>
+        <p>Guided Reflection Work</p>
+        <p>Personal Standards Assignments</p>
+        <p>Daily Workouts Based on Your Goals</p>
+        <p>Support</p>
+        <p>90-Minute Group Meeting</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIELD MANUAL -->
+  <section class="py-20 px-6 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold mb-6">You'll Work Through A Guided Field Manual</h2>
+      <p class="text-gray-300 text-lg">
+        Identify weak points in your habits and identity. Define your values. Build a personal code you actually live by — not one you talk about.
+      </p>
+    </div>
+  </section>
+
+  <!-- WHO THIS IS FOR -->
+  <section class="py-20 px-6 bg-zinc-900">
+    <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-10">
+      <div>
+        <h3 class="text-2xl font-bold mb-4">This Is For Men Who:</h3>
+        <ul class="text-gray-300 space-y-2">
+          <li>Know they are capable of more</li>
+          <li>Want more structure in their life</li>
+          <li>Are tired of inconsistency</li>
+          <li>Want to lead themselves and their families better</li>
+          <li>Are willing to be held accountable</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold mb-4">This Is Not For Men Who:</h3>
+        <ul class="text-gray-300 space-y-2">
+          <li>Are looking for a casual challenge</li>
+          <li>Don’t want to be held accountable</li>
+          <li>Are unwilling to change habits</li>
+          <li>Can’t commit to weekly meetings</li>
+          <li>Want to "try it out"</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT YOU'LL RECEIVE -->
+  <section class="py-20 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">What You'll Receive</h2>
+      <p class="text-gray-300 text-lg mb-10">Enrollment in the Sons of Freedom Mindset and Lifestyle Program includes the following:</p>
+      <div class="grid md:grid-cols-2 gap-6 text-gray-300 text-lg text-left max-w-3xl mx-auto">
+        <p>Full Field Manual + Guided Workbook</p>
+        <p>Dietary Coaching</p>
+        <p>Fitness Coaching</p>
+        <p>Weekly Group Meetings</p>
+        <p>Group Training Sessions</p>
+        <p>Completion Patch Upon Graduation</p>
+      </div>
+      <div class="mt-12 grid md:grid-cols-2 gap-6 max-w-xl mx-auto">
+        <div class="border border-zinc-700 rounded-2xl px-10 py-8">
+          <p class="uppercase tracking-widest text-sm text-gray-400 mb-2">Program Investment</p>
+          <p class="text-5xl font-extrabold">$299</p>
+          <p class="text-gray-400 mt-2 text-sm">One-Time Enrollment</p>
+        </div>
+        <div class="border border-zinc-700 rounded-2xl px-10 py-8">
+          <p class="uppercase tracking-widest text-sm text-gray-400 mb-2">Weekly Option</p>
+          <p class="text-5xl font-extrabold">$39</p>
+          <p class="text-gray-400 mt-2 text-sm">Per Week</p>
+          <p class="text-gray-400 mt-2 text-sm">Billed for the durattion of the program</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SMALL GROUP DATES -->
+  <section class="py-20 px-6 bg-zinc-900">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Small Group Meeting Dates</h2>
+      <p class="text-lg text-gray-200 font-semibold mb-6">Program Begins March 14</p>
+      <div class="grid md:grid-cols-4 gap-4 text-gray-300 text-lg max-w-3xl mx-auto mb-8">
+        <p>March 14</p>
+        <p>March 21</p>
+        <p>March 28</p>
+        <p>April 4</p>
+        <p>April 11</p>
+        <p>April 18</p>
+        <p>April 25</p>
+        <p>May 2</p>
+      </div>
+      <div class="mb-6">
+        <p class="text-lg text-gray-200 font-semibold">Saturdays at 5:30pm</p>
+        <p class="text-gray-300">Blacksheep CrossFit</p>
+        <p class="text-gray-400 text-sm">975 Gateway Blvd, Suite 106</p>
+      </div>
+      <p class="text-gray-400 text-sm max-w-2xl mx-auto">
+        If you cannot make a meeting, you will still receive the information and work that was distributed that day.
+      </p>
+    </div>
+  </section>
+
+  <!-- APPLY -->
+  <section id="apply" class="py-24 px-6 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="text-4xl font-bold mb-6">Apply For The Mindset and Lifestyle Program</h2>
+      <p class="text-gray-300 mb-8 text-lg">
+        This program is not open enrollment. All applicants are reviewed prior to acceptance.
+      </p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfnWpAfDRQUCtIbVEF_iu-Y4VkVcmPCF_SYt_1RH9J_S9V4RQ/viewform?usp=header" target="_blank" class="bg-white text-black font-semibold px-8 py-4 rounded-2xl text-lg hover:scale-105 transition">Submit Application</a>
+    </div>
+  </section>
+
+  <footer class="text-center text-gray-500 py-10 text-sm">
+    Sons of Freedom
+  </footer>
+
+</body>
+</html>
